@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee" 
+
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd" 
+ version="3.1">
+ 
+ <!-- artist insert -->
+	<servlet>
+	<servlet-name>InsertServlet</servlet-name>
+	<servlet-class>webpackage.InsertServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>InsertServlet</servlet-name>
+	<url-pattern>/InsertServlet</url-pattern>
+	</servlet-mapping>
+	
+	<!-- artist getallservelet -->
+	<servlet>
+	<servlet-name>GetAllServlet</servlet-name>
+	<servlet-class>webpackage.GetAllServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>GetAllServlet</servlet-name>
+	<url-pattern>/GetAllServlet</url-pattern>
+	</servlet-mapping>
+	
+	<!-- artist update -->
+	<servlet>
+	<servlet-name>UpdateServlet</servlet-name>
+	<servlet-class>webpackage.UpdateServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>UpdateServlet</servlet-name>
+	<url-pattern>/UpdateServlet</url-pattern>
+	</servlet-mapping>
+	
+	<!-- artist delete -->
+	<servlet>
+	<servlet-name>DeleteServlet</servlet-name>
+	<servlet-class>webpackage.DeleteServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>DeleteServlet</servlet-name>
+	<url-pattern>/DeleteServlet</url-pattern>
+	</servlet-mapping>
+	
+	<!-- User Sign up -->
+     <servlet>
+     	<servlet-name>UserInsertServlet</servlet-name>
+     	<servlet-class>usersignup.UserInsertServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>UserInsertServlet</servlet-name>
+     	<url-pattern>/UserInsertServlet</url-pattern>
+     </servlet-mapping>
+     
+     
+     <!-- User Login -->
+     <servlet>
+     	<servlet-name>LoginServlet</servlet-name>
+     	<servlet-class>usersignup.LoginServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>LoginServlet</servlet-name>
+     	<url-pattern>/LoginServlet</url-pattern>
+     </servlet-mapping>
+     
+     
+     <!-- User Profile -->
+     <servlet>
+     	<servlet-name>UserProfileServlet</servlet-name>
+     	<servlet-class>usersignup.UserProfileServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>UserProfileServlet</servlet-name>
+     	<url-pattern>/UserProfileServlet</url-pattern>
+     </servlet-mapping>
+     
+     
+     <!-- Update User Profile -->
+     <servlet>
+     	<servlet-name>UpdateUserProfileServlet</servlet-name>
+     	<servlet-class>usersignup.UpdateUserProfileServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>UpdateUserProfileServlet</servlet-name>
+     	<url-pattern>/UpdateUserProfileServlet</url-pattern>
+     </servlet-mapping>
+     
+     
+     <!-- Delete User Profile -->
+     <servlet>
+     	<servlet-name>DeleteProfileServlet</servlet-name>
+     	<servlet-class>usersignup.DeleteProfileServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>DeleteProfileServlet</servlet-name>
+     	<url-pattern>/DeleteProfileServlet</url-pattern>
+     </servlet-mapping>
+     
+     <!--create playlist call servlet -->
+
+     <servlet>
+     	<servlet-name>InsertCreatePlylistServlet </servlet-name>
+     	<servlet-class>music_store_Package.InsertCreatePlylistServlet</servlet-class>
+     </servlet>
+  
+ <!-- create playlist setup servlet  -->
+     <servlet-mapping>
+     	<servlet-name>InsertCreatePlylistServlet</servlet-name>
+     	<url-pattern>/InsertCreatePlylistServlet</url-pattern>
+     </servlet-mapping>
+     
+     
+<!--create playlist call servlet -->
+
+     <servlet>
+     	<servlet-name>createPlylistGetAll</servlet-name>
+     	<servlet-class>music_store_Package.createPlylistGetAll</servlet-class>
+     </servlet>
+  
+ <!-- create playlist setup servlet  -->
+     <servlet-mapping>
+     	<servlet-name>createPlylistGetAll</servlet-name>
+     	<url-pattern>/createPlaylistGetAll</url-pattern>
+     </servlet-mapping>
+     
+     
+     <!--create playlist  data update servlet -->
+
+     <servlet>
+     	<servlet-name>updateCreatePlylistServlet</servlet-name>
+     	<servlet-class>music_store_Package.updateCreatePlylistServlet</servlet-class>
+     </servlet>
+  
+ <!-- create playlist setup servlet  -->
+     <servlet-mapping>
+     	<servlet-name>updateCreatePlylistServlet</servlet-name>
+     	<url-pattern>/updateCreatePlaylistServlet</url-pattern>
+     </servlet-mapping>
+     
+     
+       <!-- create playlist data delete servlet -->
+
+     <servlet>
+     	<servlet-name>deleteCreatePlaylistServlet</servlet-name>
+     	<servlet-class>music_store_Package.deleteCreatePlaylistServlet</servlet-class>
+     </servlet>
+  
+ <!-- create playlist setup servlet  -->
+     <servlet-mapping>
+     	<servlet-name>deleteCreatePlaylistServlet</servlet-name>
+     	<url-pattern>/deleteCreatePlaylistServlet</url-pattern>
+     </servlet-mapping>
+     
+     <!-- Insert  Reviews-->
+    <servlet>
+        <servlet-name>ReviewsInsertServlet</servlet-name>
+        <servlet-class>Onlinemusicstore.ReviewsInsertServlet</servlet-class> <!-- Replace with actual package and class -->
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ReviewsInsertServlet</servlet-name>
+        <url-pattern>/ReviewsInsertServlet</url-pattern>
+    </servlet-mapping>
+    
+    <!-- allReviews-->
+     <servlet>
+        <servlet-name>GetAllReviewServlet</servlet-name>
+        <servlet-class>Onlinemusicstore.GetAllReviewServlet</servlet-class> <!-- Replace with actual package and class -->
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>GetAllReviewServlet</servlet-name>
+        <url-pattern>/GetAllReviewServlet</url-pattern>
+    </servlet-mapping>
+    
+    <!-- update Reviews-->
+         <servlet>
+        <servlet-name>ReviewUpdateServlet</servlet-name>
+        <servlet-class>Onlinemusicstore.ReviewUpdateServlet</servlet-class> <!-- Replace with actual package and class -->
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ReviewUpdateServlet</servlet-name>
+        <url-pattern>/ReviewUpdateServlet</url-pattern>
+    </servlet-mapping>
+    
+    <!-- delete Reviews-->
+    
+       <servlet>
+        <servlet-name>ReviewDeleteServlet</servlet-name>
+        <servlet-class>Onlinemusicstore.ReviewDeleteServlet</servlet-class> <!-- Replace with actual package and class -->
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ReviewDeletServlet</servlet-name>
+        <url-pattern>/ReviewDeleteServlet</url-pattern>
+    </servlet-mapping>
+     
+	
+	<!-- Admin dashboard -->
+     <servlet>
+     	<servlet-name>AdminDashboardServlet</servlet-name>
+     	<servlet-class>usersignup.AdminDashboardServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>AdminDashboardServlet</servlet-name>
+     	<url-pattern>/AdminDashboardServlet</url-pattern>
+     </servlet-mapping>
+     
+     <!-- Admin dashboard profile delete-->
+     <servlet>
+     	<servlet-name>DeleteUserByAdminServlet</servlet-name>
+     	<servlet-class>usersignup.DeleteUserByAdminServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>DeleteUserByAdminServlet</servlet-name>
+     	<url-pattern>/DeleteUserByAdminServlet</url-pattern>
+     </servlet-mapping>
+     
+     <!-- artist Songs display in home page -->
+	<servlet>
+	<servlet-name>DisplayPublicServlet</servlet-name>
+	<servlet-class>webpackage.DisplayPublicServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>DisplayPublicServlet</servlet-name>
+	<url-pattern>/DisplayPublicServlet</url-pattern>
+	</servlet-mapping>
+	
+	
+	<!-- Admin Insert Announcements -->
+	<servlet>
+	<servlet-name>InsertAnnouncementServlet</servlet-name>
+	<servlet-class>announcements.InsertAnnouncementServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	<servlet-name>InsertAnnouncementServlet</servlet-name>
+	<url-pattern>/InsertAnnouncementServlet</url-pattern>
+	</servlet-mapping>
+	
+	<!-- Display ALL Announcements -->
+	<servlet>
+	<servlet-name>AnnouncementGetAll</servlet-name>
+	<servlet-class>announcements.AnnouncementGetAll</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	<servlet-name>AnnouncementGetAll</servlet-name>
+	<url-pattern>/AnnouncementGetAll</url-pattern>
+	</servlet-mapping>
+	
+	<!-- Update Announcements -->
+	<servlet>
+	<servlet-name>UpdateAnnouncement</servlet-name>
+	<servlet-class>announcements.UpdateAnnouncement</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	<servlet-name>UpdateAnnouncement</servlet-name>
+	<url-pattern>/UpdateAnnouncement</url-pattern>
+	</servlet-mapping>
+	
+	<!-- Delete Announcements -->
+	<servlet>
+	<servlet-name>DeleteAnnouncementServlet</servlet-name>
+	<servlet-class>announcements.DeleteAnnouncementServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	<servlet-name>DeleteAnnouncementServlet</servlet-name>
+	<url-pattern>/DeleteAnnouncementServlet</url-pattern>
+	</servlet-mapping>
+	
+	<!-- Display public Announcements -->
+	<servlet>
+	<servlet-name>DisplayAnnouncementPublicServlet</servlet-name>
+	<servlet-class>announcements.DisplayAnnouncementPublicServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	<servlet-name>DisplayAnnouncementPublicServlet</servlet-name>
+	<url-pattern>/DisplayAnnouncementPublicServlet</url-pattern>
+	</servlet-mapping>
+</web-app>

@@ -1,0 +1,141 @@
+package music_store_Package;
+
+import java.sql.*;
+import java.util.ArrayList;
+import java.util.List;
+
+public class createPlalyistController {
+
+    private static boolean isSuccess;
+    private static Connection con = null;
+    private static Statement stmt = null;
+    private static ResultSet rs = null;
+
+    // ✅ INSERT DATA with songId
+    public static boolean insertdata(String playlist_name, String select_song, String genre, String description, String privacy) {
+        boolean isSuccess = false;
+        try {
+            con = DBConnection.getConnection();
+            String sql = "INSERT INTO createPlaylist (playlist_name, song_id, select_genre, description, privacy) VALUES (?, ?, ?, ?, ?)";
+            PreparedStatement ps = con.prepareStatement(sql);
+            ps.setString(1, playlist_name);
+            ps.setString(2, select_song);
+            ps.setString(3, genre);
+            ps.setString(4, description);
+            ps.setString(5, privacy);
+            int rs = ps.executeUpdate();
+            isSuccess = rs > 0;
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+        return isSuccess;
+    }
+
+    // ✅ Check for duplicate playlist name
+    public static boolean isPlaylistNameExists(String playlistName) {
+        boolean exists = false;
+        try {
+            con = DBConnection.getConnection();
+            String sql = "SELECT id FROM createPlaylist WHERE playlist_name = ?";
+            PreparedStatement ps = con.prepareStatement(sql);
+            ps.setString(1, playlistName);
+            rs = ps.executeQuery();
+            exists = rs.next();
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+        return exists;
+    }
+
+    // ✅ Get playlist by ID
+    public static List<createPlaylistModel> getById(String id) {
+        int convertedID = Integer.parseInt(id);
+        ArrayList<createPlaylistModel> list = new ArrayList<>();
+        try {
+            con = DBConnection.getConnection();
+            String sql = "SELECT * FROM createPlaylist WHERE id = ?";
+            PreparedStatement ps = con.prepareStatement(sql);
+            ps.setInt(1, convertedID);
+            rs = ps.executeQuery();
+
+            while (rs.next()) {
+                createPlaylistModel cp = new createPlaylistModel(
+                    rs.getInt("id"),
+                    rs.getString("playlist_name"),
+                    String.valueOf(rs.getInt("song_id")),  // song ID as string for model compatibility
+                    rs.getString("select_genre"),
+                    rs.getString("description"),
+                    rs.getString("privacy")
+                );
+                list.add(cp);
+            }
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+        return list;
+    }
+
+    // ✅ Get all playlists
+    public static List<createPlaylistModel> getAllcreateplaylist() {
+        ArrayList<createPlaylistModel> list = new ArrayList<>();
+        try {
+            con = DBConnection.getConnection();
+            String sql = "SELECT * FROM createPlaylist";
+            PreparedStatement ps = con.prepareStatement(sql);
+            rs = ps.executeQuery();
+
+            while (rs.next()) {
+                createPlaylistModel cp = new createPlaylistModel(
+                    rs.getInt("id"),
+                    rs.getString("playlist_name"),
+                    String.valueOf(rs.getInt("song_id")),
+                    rs.getString("select_genre"),
+                    rs.getString("description"),
+                    rs.getString("privacy")
+                );
+                list.add(cp);
+            }
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+        return list;
+    }
+
+    // ✅ Update playlist
+    public static boolean updatedata(String id, String playlist_name, int songId, String select_genre, String description, String privacy) {
+        boolean isSuccess = false;
+        try {
+            con = DBConnection.getConnection();
+            String sql = "UPDATE createPlaylist SET playlist_name = ?, song_id = ?, select_genre = ?, description = ?, privacy = ? WHERE id = ?";
+            PreparedStatement ps = con.prepareStatement(sql);
+            ps.setString(1, playlist_name);
+            ps.setInt(2, songId);
+            ps.setString(3, select_genre);
+            ps.setString(4, description);
+            ps.setString(5, privacy);
+            ps.setInt(6, Integer.parseInt(id));
+            int rows = ps.executeUpdate();
+            isSuccess = rows > 0;
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+        return isSuccess;
+    }
+
+    // ✅ Delete playlist
+    public static boolean deletedata(String id) {
+        int convID = Integer.parseInt(id);
+        boolean isSuccess = false;
+        try {
+            con = DBConnection.getConnection();
+            String sql = "DELETE FROM createPlaylist WHERE id = ?";
+            PreparedStatement ps = con.prepareStatement(sql);
+            ps.setInt(1, convID);
+            int rs = ps.executeUpdate();
+            isSuccess = rs > 0;
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+        return isSuccess;
+    }
+}

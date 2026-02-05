@@ -1,0 +1,5 @@
+package announcements;
+
+public class DBConnection {
+
+}

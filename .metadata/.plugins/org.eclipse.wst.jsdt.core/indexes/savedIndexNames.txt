@@ -1,0 +1,8 @@
+INDEX VERSION 1.4+C:\Users\user\Desktop\Online Music Store\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+83699075.index
+1368103122.index
+1203924384.index
+286026381.index
+705298089.index
+3720581846.index
+1371818101.index

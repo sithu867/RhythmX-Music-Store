@@ -1,0 +1,14 @@
+127.0.0.1 - - [14/May/2025:23:26:02 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [14/May/2025:23:26:05 +0530] "GET /online_music_store/Home.jsp HTTP/1.1" 200 5701
+0:0:0:0:0:0:0:1 - - [14/May/2025:23:26:05 +0530] "GET /online_music_store/images/m2.jpg HTTP/1.1" 200 365743
+0:0:0:0:0:0:0:1 - - [14/May/2025:23:26:05 +0530] "GET /online_music_store/images/m1.jpg HTTP/1.1" 200 79611
+0:0:0:0:0:0:0:1 - - [14/May/2025:23:26:05 +0530] "GET /online_music_store/images/m3.jpg HTTP/1.1" 200 9303
+0:0:0:0:0:0:0:1 - - [14/May/2025:23:26:05 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [14/May/2025:23:26:08 +0530] "GET /online_music_store/insertCreatePlaylist.jsp HTTP/1.1" 200 6319
+0:0:0:0:0:0:0:1 - - [14/May/2025:23:26:11 +0530] "GET /online_music_store/DisplayPublicServlet HTTP/1.1" 200 7662
+0:0:0:0:0:0:0:1 - - [14/May/2025:23:26:24 +0530] "GET /online_music_store/ReviewsInsert.jsp HTTP/1.1" 200 6479
+0:0:0:0:0:0:0:1 - - [14/May/2025:23:26:28 +0530] "GET /online_music_store/ContactUs.jsp HTTP/1.1" 200 4661
+0:0:0:0:0:0:0:1 - - [14/May/2025:23:26:30 +0530] "GET /online_music_store/DisplayPublicServlet HTTP/1.1" 200 7662
+0:0:0:0:0:0:0:1 - - [14/May/2025:23:27:02 +0530] "GET /online_music_store/DisplayPublicServlet?keyword=oh+my+god HTTP/1.1" 200 5703
+0:0:0:0:0:0:0:1 - - [14/May/2025:23:27:11 +0530] "GET /online_music_store/Home.jsp HTTP/1.1" 200 5701
+0:0:0:0:0:0:0:1 - - [14/May/2025:23:27:13 +0530] "GET /online_music_store/Login.jsp HTTP/1.1" 200 3499
